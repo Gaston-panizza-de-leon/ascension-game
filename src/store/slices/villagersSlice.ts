@@ -119,7 +119,7 @@ export const createVillagersSlice: StateCreator<
     const currentPolicy = state.foodPolicy;
 
     // 1. ORDENAR: Creamos una copia y la ordenamos según la política.
-    let villagersToFeed = [...state.villagers];
+    const villagersToFeed = [...state.villagers];
     if (currentPolicy === 'Triage') {
       villagersToFeed.sort((a, b) => a.hungerState - b.hungerState);
     } else if (currentPolicy === 'SurvivalOfTheFittest') {
@@ -142,7 +142,7 @@ export const createVillagersSlice: StateCreator<
       }
 
       let villagerSurvived = true;
-      let updatedVillager = { ...villager };
+      const updatedVillager = { ...villager };
 
       if (availableFood >= foodNeeded) {
         // Puede comer.

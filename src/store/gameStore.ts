@@ -11,7 +11,7 @@ import buildingBlueprints from '../data/buildings.json';
 import { saveService, type GameSaveData } from '../utils/saveService';
 
 // --- CONSTANTES ---
-const XP_GAIN_PER_UNIT = 10; // La ganancia de XP
+const XP_GAIN_PER_UNIT = 5; // La ganancia de XP
 const WOOD_CYCLE_DAYS = 0.5;
 const FOOD_CYCLE_DAYS = 1;
 const POPULATION_PER_HOUSE = 4;

@@ -28,3 +28,17 @@
   font-size: 0.9rem;
   color: #e0e0e0;
 }
+.draggable {
+  touch-action: none; /* Necesario para arrastrar en pantallas táctiles */
+}
+
+/* El original se queda en su sitio, atenuado, mientras se arrastra la copia */
+.dragging {
+  opacity: 0.35;
+}
+
+.overlay {
+  cursor: grabbing;
+  background-color: #4f4f4f;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5), 0 0 10px rgba(127, 195, 255, 0.3);
+}

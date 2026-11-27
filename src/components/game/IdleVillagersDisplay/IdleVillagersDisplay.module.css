@@ -1,8 +1,6 @@
-
-
 .panel {
   position: fixed;
-  top: 160px;      
+  top: 160px;
   left: 15px;
   width: 200px;
   background-color: rgba(15, 15, 15, 0.85);
@@ -10,35 +8,57 @@
   border: 1px solid #444;
   padding: 10px;
   backdrop-filter: blur(5px);
-  z-index: 999; 
+  z-index: 999;
   color: #e0e0e0;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+/* Se resalta cuando se arrastra a un aldeano con trabajo, para poder desasignarlo */
+.panel.dropTarget {
+  border-style: dashed;
+  border-color: #64b5f6;
+}
+
+.panel.over {
+  background-color: rgba(100, 181, 246, 0.15);
 }
 
 .header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  font: inherit;
   font-weight: 600;
-  text-align: center;
-  padding-bottom: 8px;
-  margin-bottom: 8px;
+  padding: 0 0 8px;
+  margin: 0;
+  background: none;
+  border: none;
   border-bottom: 1px solid #555;
   color: #f0e6d2; /* Color claro consistente con modalTitle */
+  cursor: pointer;
+}
+
+.chevron {
+  color: #64b5f6; /* Mismo azul ligero usado para población */
+  font-size: 0.8rem;
 }
 
 .villagerList {
   list-style: none;
   padding: 0;
-  margin: 0;
+  margin: 8px 0 0;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
+  max-height: 50vh;
+  overflow-y: auto;
 }
 
-.villagerItem {
-  background-color: rgba(255, 255, 255, 0.05);
-  padding: 6px 10px;
-  border-radius: 4px;
-  color: #e0e0e0; /* Texto consistente con ResourceDisplay */
-}
-
-.villagerIcon {
-  color: #64b5f6; /* Mismo azul ligero usado para población */
+.hint {
+  margin: 8px 0 0;
+  font-size: 0.75rem;
+  text-align: center;
+  color: #9e9e9e;
 }
